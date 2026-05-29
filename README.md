@@ -21,21 +21,3 @@ A high-security backend authentication system built with **Node.js, Express, and
 *   **Database**: MongoDB (Mongoose ORM)
 *   **Security & Encryption**: **Bcrypt** (Password Hashing), Node.js Native **Crypto** (Secure Token Generation), JSON Web Tokens (JWT)
 *   **Mailing Service**: Nodemailer (via Google SMTP)
-
----
-
-## ⚙️ Environment Setup
-
-To run this project locally, create a `.env` file in the root directory and map it according to your `.env.example`:
-
-```env
-# Database Configuration
-MONGO_URI=your_mongodb_connection_string
-
-# JWT Secret Keys
-ACCESS_TOKEN_SECRET=your_access_token_secret
-REFRESH_TOKEN_SECRET=your_refresh_token_secret
-
-# Google SMTP Mail Configuration
-EMAIL_USER=your_gmail_address
-EMAIL_PASS=your_google_app_password
